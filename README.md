@@ -1,7 +1,10 @@
-<div align="center">
+## `/subashbaniyaa ~ forever a student of the craft.`
+
 <img src="assets/data.svg" alt="Data">
-  <hr style="border: 1px solid #333333;">
-<table align="center">
+
+  ---
+  ##  `⚡tech-stack`
+<table>
 
 <!-- Row 1 -->
 <tr>
@@ -136,5 +139,3 @@
 </tr>
 
 </table>
-
-</div>
