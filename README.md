@@ -1,5 +1,6 @@
 <div align="center">
-
+<img src="assets/data.svg" alt="Data">
+  <hr style="border: 1px solid #333333;">
 <table align="center">
 
 <!-- Row 1 -->
