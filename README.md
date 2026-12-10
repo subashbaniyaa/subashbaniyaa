@@ -1,5 +1,3 @@
-## `/subashbaniyaa ~ forever a student of the craft.`
-
 <img src="assets/data.svg" alt="Data">
 
 ---
